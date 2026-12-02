@@ -1,0 +1,10 @@
+# Local data: user accounts and saved projects are never committed
+users.csv
+projects.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
